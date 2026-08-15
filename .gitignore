@@ -1,0 +1,13 @@
+# Base de datos y logs generados en tiempo de ejecución
+*.db
+registro.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Sistema
+.DS_Store
